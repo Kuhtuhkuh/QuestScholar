@@ -1,0 +1,8 @@
+google-auth-oauthlib~=1.2.2
+google-api-python-client~=2.178.0
+protobuf~=6.31.1
+requests~=2.32.4
+agno~=1.7.8
+beautifulsoup4~=4.13.4
+python-dotenv~=1.1.1
+rich~=14.1.0
